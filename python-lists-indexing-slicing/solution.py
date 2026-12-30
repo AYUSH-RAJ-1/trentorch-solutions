@@ -29,8 +29,7 @@ def set_every_other(lst: list, value: int) -> None:
 
     if not lst:
         return lst
-    for i in range(0,len(lst),2):
-        lst[i] = value
+    lst[::2] = [value]*(len(lst[::2]))
     return lst
 
     
